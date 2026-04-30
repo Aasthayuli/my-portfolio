@@ -18,6 +18,39 @@ const Navbar = () => {
     menuRef.current.style.right = "-350px";
   };
 
+  const menuItems = [
+    {
+      id: "1",
+      name: "Home",
+      href: "home",
+    },
+    {
+      id: "2",
+      name: "About",
+      href: "about",
+    },
+    {
+      id: "3",
+      name: "Experience",
+      href: "experience",
+    },
+    {
+      id: "4",
+      name: "Project",
+      href: "work",
+    },
+    {
+      id: "5",
+      name: "Certificates",
+      href: "services",
+    },
+    {
+      id: "6",
+      name: "Contact",
+      href: "contact",
+    },
+  ];
+
   return (
     <div className="flex items-center justify-between px-16 py-4 navbar">
       <div className="flex items-center gap-2 text-4xl">
@@ -46,90 +79,29 @@ const Navbar = () => {
           }}
           className="nav-mob-close "
         />
-        <li className="menu-li">
-          <AnchorLink
-            className="anchor-link"
-            href="#home"
-            onClick={() => {
-              enableSound && enableSound();
-            }}
-          >
-            <p onClick={() => setMenu("home")}>Home</p>
-          </AnchorLink>
-          {menu === "home" ? <div className="underline"></div> : <></>}
-        </li>
-        <li className="menu-li">
-          <AnchorLink
-            className="anchor-link"
-            offset={50}
-            href="#about"
-            onClick={() => {
-              enableSound && enableSound();
-            }}
-          >
-            <p onClick={() => setMenu("about")}>About me</p>
-          </AnchorLink>
-          {menu === "about" ? <div className="underline"></div> : <></>}
-        </li>
-        <li className="menu-li">
-          <AnchorLink
-            className="anchor-link"
-            offset={50}
-            href="#experience"
-            onClick={() => {
-              enableSound && enableSound();
-            }}
-          >
-            <p onClick={() => setMenu("experience")}>Experience</p>
-          </AnchorLink>
-          {menu === "experience" ? <div className="underline"></div> : <></>}
-        </li>
-        <li className="menu-li">
-          <AnchorLink
-            className="anchor-link"
-            offset={50}
-            href="#work"
-            onClick={() => {
-              enableSound && enableSound();
-            }}
-          >
-            <p onClick={() => setMenu("work")}>Projects</p>
-          </AnchorLink>
-          {menu === "work" ? <div className="underline"></div> : <></>}
-        </li>
-        <li className="menu-li">
-          <AnchorLink
-            className="anchor-link"
-            offset={50}
-            href="#services"
-            onClick={() => {
-              enableSound && enableSound();
-            }}
-          >
-            <p onClick={() => setMenu("services")}>Certificates</p>
-          </AnchorLink>
-          {menu === "services" ? <div className="underline"></div> : <></>}
-        </li>
-        <li className="menu-li">
-          <AnchorLink
-            className="anchor-link"
-            offset={50}
-            href="#contact"
-            onClick={() => {
-              enableSound && enableSound();
-            }}
-          >
-            <p onClick={() => setMenu("contact")}>Contact</p>
-          </AnchorLink>
-          {menu === "contact" ? <div className="underline"></div> : <></>}
-        </li>
+        {menuItems.map((item) => {
+          return (
+            <li className="menu-li" key={item.id}>
+              <AnchorLink
+                className="anchor-link"
+                href={`#${item.href}`}
+                onClick={() => {
+                  enableSound && enableSound();
+                }}
+              >
+                <p onClick={() => setMenu(item.href)}>{item.name}</p>
+              </AnchorLink>
+              {menu === item.href ? <div className="underline"></div> : <></>}
+            </li>
+          );
+        })}
       </ul>
       <div className="py-2 px-4 cursor-pointer text-xl rounded-3xl bg-[linear-gradient(267deg,_#58a0c8_0.36%,_#34699A_102.06%)] transition duration-500 transform hover:scale-105 nav-connect">
         <AnchorLink
           className="anchor-link"
           offset={50}
           href="#contact"
-          onClick={enableSound}
+          onClick={enableSound && enableSound()}
         >
           Connect with Me
         </AnchorLink>

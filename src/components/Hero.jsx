@@ -26,7 +26,7 @@ const Hero = () => {
 
       <p className="w-1/2 text-center text-2xl">
         Software developer focused on building practical applications using
-        Python, Flask, React and Java. Interested in backend systems and solving
+        Python, Flask, React and SQL. Interested in backend systems and solving
         real-world problems through efficient software solutions.
       </p>
       <div className="flex items-center gap-10 text-xl mb-10 hero-action">

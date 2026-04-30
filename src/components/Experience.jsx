@@ -32,7 +32,7 @@ const Experience = () => {
                     deployment experience.
                   </p>
                   <p>
-                    <b>Skills:</b> Core Python, Flask, SQL, REST APIs, Database
+                    <b>Skills:</b> Python, Flask, SQL, REST APIs, Database
                     Design
                   </p>
                 </div>
