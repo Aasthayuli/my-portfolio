@@ -35,28 +35,6 @@ const About = () => {
         <div className="flex flex-col gap-[80px]">
           <div className="flex flex-col gap-[20px] text-2xl about-para">
             <p>
-              {/* I am a{" "}
-              <span className="gradient-text">
-                final year Computer Science student
-              </span>{" "}
-              skilled in programming languages{" "}
-              <span className="gradient-text">python </span> and{" "}
-              <span className="gradient-text">core java</span> and have done a
-              internship as{" "}
-              <span className="gradient-text">python developer</span>. I also
-              have exposure to <span className="gradient-text">AI/ML</span>{" "}
-              through personal projects. Currently I practice Data Structures
-              and Algorithms. I have{" "}
-              <span className="gradient-text">
-                project based learning experience
-              </span>{" "}
-              with
-              <span className="gradient-text">
-                {" "}
-                high learning discipline{" "}
-              </span>{" "}
-              . Eager to work where I can apply my current skills, gain
-              experience and grow as a developer. */}
               Hello, I'm <span className="gradient-text">Aasthayuli, </span> a
               final-year{" "}
               <span className="gradient-text"> Computer Science Student</span>{" "}
@@ -151,11 +129,6 @@ const About = () => {
             <img src={css} />
             <span>CSS </span>
           </div>
-
-          {/* <div className="img-div animate-pulse">
-            <img src={bootstrap} />
-            <span>BootStrap</span>
-          </div> */}
         </div>
         <div className="card-title gradient-text ">
           <h4>Visit Competitive Programming </h4>

@@ -1,5 +1,5 @@
 import project3_img from "../assets/project_3.png";
-// import project4_img from "../assets/project_4.png";
+import project4_img from "../assets/project4.png";
 import project6_img from "../assets/DrManagement.png";
 import project5_img from "../assets/project_5.png";
 import internship from "../assets/internship.png";
@@ -12,12 +12,6 @@ export const mywork_data = [
     w_link: "https://github.com/Aasthayuli/Grocery_Inventory_Management",
     w_techstacks: "Web Application | Flask | React | Tailwind | MySQL | GCP",
   },
-  // {
-  //   w_no: 4,
-  //   w_name: "Voice Assistant",
-  //   w_img: project4_img,
-  //   w_link: "https://github.com/Aasthayuli/Voice_Assistant_with_Groq_API",
-  // },
   {
     w_no: 4,
     w_name: "Hospital Management System",
@@ -31,6 +25,13 @@ export const mywork_data = [
     w_img: project5_img,
     w_link: "https://github.com/Aasthayuli/water-quality-classifier-enhanced",
     w_techstacks: "DL Model | Resnet18 | PyTorch | OpenCV | Streamlit",
+  },
+  {
+    w_no: 6,
+    w_name: "My Portfolio",
+    w_img: project4_img,
+    w_link: "https://github.com/Aasthayuli/my-portfolio",
+    w_techstacks: "My Personal Portfolio | React | Tailwind ",
   },
 ];
 export const experience_data = [
