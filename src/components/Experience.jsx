@@ -26,10 +26,12 @@ const Experience = () => {
 
                 <div className="md:text-[18px] flex flex-col gap-2">
                   <p>
-                    Completed intensive 3-month internship focusing on Python
-                    backend development, Flask REST APIs, and MySQL databases.
-                    Built production-ready applications with real-world
-                    deployment experience.
+                    Learned to build REST APIs using Flask and MySQL with
+                    modular Blueprints architecture as part of structured Python
+                    training.
+                    <br />
+                    Practiced API testing using Postman and implemented request
+                    logging for debugging during training exercises.
                   </p>
                   <p>
                     <b>Skills:</b> Python, Flask, SQL, REST APIs, Database

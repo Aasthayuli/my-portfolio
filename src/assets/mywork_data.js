@@ -2,6 +2,7 @@ import project3_img from "../assets/project_3.png";
 import project4_img from "../assets/project4.png";
 import project6_img from "../assets/DrManagement.png";
 import project5_img from "../assets/project_5.png";
+import project7_img from "../assets/project_6.png";
 import internship from "../assets/internship.png";
 
 export const mywork_data = [
@@ -31,7 +32,14 @@ export const mywork_data = [
     w_name: "My Portfolio",
     w_img: project4_img,
     w_link: "https://github.com/Aasthayuli/my-portfolio",
-    w_techstacks: "My Personal Portfolio | React | Tailwind ",
+    w_techstacks: "Personal Portfolio | React | Tailwind ",
+  },
+  {
+    w_no: 7,
+    w_name: "Voice Assistant- LLM Integrated",
+    w_img: project7_img,
+    w_link: "https://github.com/Aasthayuli/Voice_Assistant_with_Groq_API",
+    w_techstacks: "Web Application | React | Flask | Groq API ",
   },
 ];
 export const experience_data = [
