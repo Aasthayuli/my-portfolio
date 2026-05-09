@@ -3,6 +3,7 @@ import project4_img from "../assets/project4.png";
 import project6_img from "../assets/DrManagement.png";
 import project5_img from "../assets/project_5.png";
 import project7_img from "../assets/project_6.png";
+import project9_img from "../assets/project_9.png";
 import internship from "../assets/internship.png";
 
 export const mywork_data = [
@@ -40,6 +41,13 @@ export const mywork_data = [
     w_img: project7_img,
     w_link: "https://github.com/Aasthayuli/Voice_Assistant_with_Groq_API",
     w_techstacks: "Web Application | React | Flask | Groq API ",
+  },
+  {
+    w_no: 8,
+    w_name: "E-Commerce Website",
+    w_img: project9_img,
+    w_link: "https://github.com/Aasthayuli/E-Commerce-Website",
+    w_techstacks: "UI | HTML | CSS | JavaScript ",
   },
 ];
 export const experience_data = [

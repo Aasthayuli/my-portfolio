@@ -54,8 +54,11 @@ const About = () => {
               <span className="gradient-text">Hospital Management System</span>{" "}
               developed using{" "}
               <span className="gradient-text">Java Swing and MySQL</span>, and a{" "}
-              <span className="gradient-text">Water Quality Classifier</span>{" "}
-              using <span className="gradient-text">PyTorch and OpenCV</span>.
+              <span className="gradient-text">
+                Voice Assistant using Groq AI
+              </span>{" "}
+              using{" "}
+              <span className="gradient-text">Groq API, Flask and React</span>.
               <br />
               <br />
               Through these projects, I have gained experience in{" "}
@@ -131,7 +134,7 @@ const About = () => {
           </div>
         </div>
         <div className="card-title gradient-text ">
-          <h4>Visit Competitive Programming </h4>
+          <h4>Visit Programming Profile </h4>
         </div>
         <div className="card-frame">
           <div className="img-div animate-pulse">
