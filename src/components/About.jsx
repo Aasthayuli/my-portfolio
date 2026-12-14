@@ -144,7 +144,10 @@ const About = () => {
             </a>
           </div>
           <div className="img-div animate-pulse">
-            <a href="https://leetcode.com/u/Aasthayuli/" target="_blank">
+            <a
+              href="https://www.geeksforgeeks.org/profile/coder1289?tab=activity"
+              target="_blank"
+            >
               <img src={GFG} />
               <span className="hover:underline">GeeksForGeeks</span>
             </a>

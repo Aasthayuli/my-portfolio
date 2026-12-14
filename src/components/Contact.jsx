@@ -52,7 +52,7 @@ const Contact = () => {
             </div>
             <div className="contact-detail">
               <img src={call_icon} alt="" />
-              <p>+91 9576357966</p>
+              <p>+91 9546837688</p>
             </div>
             <div className="contact-detail">
               <img src={location_icon} alt="" />
